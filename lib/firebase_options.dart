@@ -25,9 +25,15 @@ class DefaultFirebaseOptions {
       case TargetPlatform.iOS:
         return ios;
       case TargetPlatform.macOS:
-        return macos;
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for macos - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
       case TargetPlatform.windows:
-        return windows;
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for windows - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -41,46 +47,28 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDo2VoUKKEMnrjj5xUCXjOGKQn6t0ySPGE',
-    appId: '1:181665972324:web:5db7345425ff2430bedf71',
-    messagingSenderId: '181665972324',
-    projectId: 'sikawan-lms',
-    authDomain: 'sikawan-lms.firebaseapp.com',
-    storageBucket: 'sikawan-lms.firebasestorage.app',
+    apiKey: 'AIzaSyCthviQlQ8B9OUJzRicY-YD9L7IvKZwi2Y',
+    appId: '1:539648952374:web:c186f810a206e8eb2bf097',
+    messagingSenderId: '539648952374',
+    projectId: 'sikawan-hi32h90',
+    authDomain: 'sikawan-hi32h90.firebaseapp.com',
+    storageBucket: 'sikawan-hi32h90.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDo7A1ULcOyTG89xjT0J4j43r6u8rkc-m4',
-    appId: '1:181665972324:android:f91323847803ef52bedf71',
-    messagingSenderId: '181665972324',
-    projectId: 'sikawan-lms',
-    storageBucket: 'sikawan-lms.firebasestorage.app',
+    apiKey: 'AIzaSyD51vyYbZ0VFKjLSpbr4SZHfE_kqilTqbs',
+    appId: '1:539648952374:android:2fcc6edca1e244b22bf097',
+    messagingSenderId: '539648952374',
+    projectId: 'sikawan-hi32h90',
+    storageBucket: 'sikawan-hi32h90.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCzCEyCNYjk8Nu1b78P22NbvIrPOcSjhYc',
-    appId: '1:181665972324:ios:760b8af9426e5cbcbedf71',
-    messagingSenderId: '181665972324',
-    projectId: 'sikawan-lms',
-    storageBucket: 'sikawan-lms.firebasestorage.app',
+    apiKey: 'AIzaSyDDurA3ksknDuuuUnsGGZULHy2r2GYkbwU',
+    appId: '1:539648952374:ios:b7e116c32a09dbc42bf097',
+    messagingSenderId: '539648952374',
+    projectId: 'sikawan-hi32h90',
+    storageBucket: 'sikawan-hi32h90.firebasestorage.app',
     iosBundleId: 'com.example.sikawan',
-  );
-
-  static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyCzCEyCNYjk8Nu1b78P22NbvIrPOcSjhYc',
-    appId: '1:181665972324:ios:760b8af9426e5cbcbedf71',
-    messagingSenderId: '181665972324',
-    projectId: 'sikawan-lms',
-    storageBucket: 'sikawan-lms.firebasestorage.app',
-    iosBundleId: 'com.example.sikawan',
-  );
-
-  static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyDo2VoUKKEMnrjj5xUCXjOGKQn6t0ySPGE',
-    appId: '1:181665972324:web:280eddf6e92af207bedf71',
-    messagingSenderId: '181665972324',
-    projectId: 'sikawan-lms',
-    authDomain: 'sikawan-lms.firebaseapp.com',
-    storageBucket: 'sikawan-lms.firebasestorage.app',
   );
 }

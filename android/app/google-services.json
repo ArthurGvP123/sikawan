@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "181665972324",
-    "project_id": "sikawan-lms",
-    "storage_bucket": "sikawan-lms.firebasestorage.app"
+    "project_number": "539648952374",
+    "project_id": "sikawan-hi32h90",
+    "storage_bucket": "sikawan-hi32h90.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:181665972324:android:f91323847803ef52bedf71",
+        "mobilesdk_app_id": "1:539648952374:android:2fcc6edca1e244b22bf097",
         "android_client_info": {
           "package_name": "com.example.sikawan"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDo7A1ULcOyTG89xjT0J4j43r6u8rkc-m4"
+          "current_key": "AIzaSyD51vyYbZ0VFKjLSpbr4SZHfE_kqilTqbs"
         }
       ],
       "services": {

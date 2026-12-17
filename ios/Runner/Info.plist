@@ -46,8 +46,14 @@
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Butuh akses galeri untuk memilih foto profil.</string>
+	<string>Aplikasi ini memerlukan akses galeri untuk mengunggah foto dokumentasi kegiatan.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Aplikasi ini memerlukan izin menyimpan foto dokumentasi ke folder SiKawanPict.</string>
 	<key>NSCameraUsageDescription</key>
-	<string>Butuh akses kamera untuk mengambil foto profil.</string>
+	<string>Aplikasi ini memerlukan akses kamera jika Anda ingin mengambil foto dokumentasi secara langsung.</string>
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
 </dict>
 </plist>

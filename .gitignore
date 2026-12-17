@@ -44,5 +44,4 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
-ntx.txt
-lib\services\drive_upload_service.dart
+.env
